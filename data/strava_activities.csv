@@ -1,4 +1,6 @@
 id,name,start_date_local,type,distance,moving_time,elapsed_time,total_elevation_gain
+21228643048,Lunch Walk,2026-12-04T12:09:12Z,Walk,1445.3,1050,1135,6.0
+21227423461,Morning Walk,2026-12-04T10:42:42Z,Walk,850.7,514,514,8.0
 21218760920,Afternoon Walk,2026-12-03T13:57:54Z,Walk,4901.0,3548,5956,19.0
 21214099110,Pre Train,2026-12-03T07:18:51Z,Run,11689.2,3302,3353,103.0
 21202089551,East Harlem + Yorkville,2026-12-02T06:59:15Z,Run,19996.1,5428,6154,172.0
