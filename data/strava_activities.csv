@@ -1,4 +1,5 @@
 id,name,start_date_local,type,distance,moving_time,elapsed_time,total_elevation_gain
+21277914500,Afternoon Weight Training,2026-12-08T14:57:33Z,WeightTraining,0.0,1316,1316,0
 21254120904,Lunch Weight Training,2026-12-06T12:09:24Z,WeightTraining,0.0,1468,1468,0
 21228643048,Lunch Walk,2026-12-04T12:09:12Z,Walk,1445.3,1050,1135,6.0
 21227423461,Morning Walk,2026-12-04T10:42:42Z,Walk,850.7,514,514,8.0
